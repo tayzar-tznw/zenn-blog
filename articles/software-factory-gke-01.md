@@ -3,7 +3,7 @@ title: "Google Cloud で作るソフトウェアファクトリー #1：エー�
 emoji: "🏭"
 type: "tech"
 topics: ["gke", "kubernetes", "aiagent", "googlecloud", "gvisor"]
-published: false
+published: true
 publication_name: "google_cloud_jp"
 ---
 
@@ -242,8 +242,6 @@ Agent Substrate on GKE は、数十〜数百万規模の同時実行エージェ
 ## 8. デモ：一時停止と再開を体験する
 
 ここからは、実際に動くデモを紹介します。Claude Code と Antigravity CLI のセッションを GKE 上の Agent Substrate のアクターとして動かし、ブラウザ上のターミナルから操作します。コードは [GitHub リポジトリ](https://github.com/GoogleCloudPlatform/gcp-getting-started-lab-jp/tree/software-factory-gke) で公開しており、`make up` を 1 回実行するだけで、ご自身の Google Cloud プロジェクトにデプロイできます（手順は第 9 章）。
-
-<!-- 著者メモ：公開前に、この行をデモ動画の YouTube 埋め込みに置き換える -->
 
 デモのアプリケーション `factory` が提供する Web コンソールには、次の 4 つの画面があります。
 
